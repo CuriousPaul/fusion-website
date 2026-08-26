@@ -1,0 +1,23 @@
+{
+  "name": "fusion-korea",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fusion Korea 안내 랜딩 페이지 — 부부가 서로를 다시 발견하는 3일",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "next": "^15.3.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.8.0"
+  }
+}

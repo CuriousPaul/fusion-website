@@ -1,0 +1,95 @@
+{
+  "$schema": "https://raw.githubusercontent.com/design-tokens/community-group/main/format/design-tokens.json",
+  "meta": {
+    "name": "Fusion Korea",
+    "register": "brand landing page",
+    "version": "0.1.0",
+    "voice": "warm, quiet, human, intimate, hopeful — premium but not luxurious",
+    "motif": "paired overlapping circles (never a heart); paper grain via inline SVG turbulence",
+    "cssHome": "app/globals.css :root custom properties"
+  },
+  "color": {
+    "surface": {
+      "ivory050": { "value": "#fbf7ef", "comment": "page canvas" },
+      "ivory100": { "value": "#f6efe3", "comment": "tint wash / textarea fill" },
+      "ivory200": { "value": "#efe5d5" },
+      "paper": { "value": "#fffdf8", "comment": "cards, bubbles, timeline markers" }
+    },
+    "brand": {
+      "rosewood700": { "value": "#5a392f", "comment": "primary hover / strong ink" },
+      "rosewood600": { "value": "#6f4a3e", "comment": "primary buttons, headings" },
+      "rosewood500": { "value": "#7f574a" },
+      "clay600": { "value": "#a15c3c", "comment": "eyebrows, schedule accents" },
+      "clay500": { "value": "#b26e4b", "comment": "focus outline, numerals, motif stroke" },
+      "dusk400": { "value": "#c9a49b" },
+      "dusk300": { "value": "#d8bcb4", "comment": "selection background" }
+    },
+    "ink": {
+      "ink900": { "value": "#2d2620" },
+      "ink700": { "value": "#4b4038", "comment": "body copy" },
+      "ink500": { "value": "#7a6e63", "comment": "notes, captions" }
+    },
+    "line": {
+      "hairline": { "value": "rgba(111, 74, 62, 0.16)" },
+      "hairlineStrong": { "value": "rgba(111, 74, 62, 0.32)" },
+      "duskWash": { "value": "rgba(201, 164, 155, 0.2)" },
+      "clayWash": { "value": "rgba(178, 110, 75, 0.14)" }
+    }
+  },
+  "typography": {
+    "fontDisplay": {
+      "value": "\"Noto Serif KR\", \"Nanum Myeongjo\", \"Song Myung\", Baskerville, Georgia, \"Times New Roman\", serif"
+    },
+    "fontBody": {
+      "value": "\"Pretendard Variable\", Pretendard, \"Noto Sans KR\", -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Malgun Gothic\", system-ui, sans-serif"
+    },
+    "scale": {
+      "step-1": { "value": "clamp(0.82rem, 0.79rem + 0.15vw, 0.92rem)" },
+      "step0": { "value": "clamp(0.95rem, 0.92rem + 0.2vw, 1.06rem)" },
+      "step1": { "value": "clamp(1.15rem, 1.05rem + 0.5vw, 1.35rem)" },
+      "step2": { "value": "clamp(1.45rem, 1.2rem + 1.2vw, 2rem)" },
+      "step3": { "value": "clamp(1.75rem, 1.38rem + 2.2vw, 2.7rem)" },
+      "step4": { "value": "clamp(2.15rem, 1.6rem + 3.2vw, 3.4rem)" }
+    },
+    "koreanRules": {
+      "wordBreak": "keep-all",
+      "overflowWrap": "break-word",
+      "lineHeightBody": 1.75,
+      "lineHeightHeading": "1.35–1.6",
+      "eyebrowTracking": "0.22em"
+    }
+  },
+  "space": {
+    "2xs": "0.375rem",
+    "xs": "0.625rem",
+    "s": "1rem",
+    "m": "1.5rem",
+    "l": "2.25rem",
+    "xl": "3.5rem",
+    "2xl": "5rem",
+    "contentMaxWidth": "68rem",
+    "gutter": "1.25rem (100% - 2.5rem column)"
+  },
+  "radius": {
+    "s": "8px",
+    "m": "14px",
+    "l": "22px",
+    "pill": "999px",
+    "bubble": "18px 18px 18px 4px (mirrored on alternate side)"
+  },
+  "shadow": {
+    "soft": "0 1px 2px rgba(74,48,38,.05), 0 18px 44px -30px rgba(74,48,38,.28)",
+    "lift": "0 2px 4px rgba(45,38,32,.06), 0 40px 90px -46px rgba(45,38,32,.5)"
+  },
+  "motion": {
+    "duration": "180ms",
+    "easing": "ease",
+    "reducedMotion": "honor prefers-reduced-motion (auto scroll, ~0 transitions)"
+  },
+  "accessibility": {
+    "focusOutline": "2.5px solid #b26e4b, offset 3px (inset on FAQ triggers)",
+    "shareFeedback": "role=status / aria-live polite",
+    "faq": "button[aria-expanded] + region panels, hidden attribute",
+    "dialog": "native dialog showModal (focus trap + Esc + restore)"
+  }
+}

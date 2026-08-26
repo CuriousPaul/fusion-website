@@ -55,7 +55,7 @@ const sourceChecks = [
   {
     file: "app/components.tsx",
     label: "application details dialog",
-    phrases: ["신청하기", "토스뱅크 1002-4710-6716", "펀더멘탈", "서울 강남 부근"],
+    phrases: ["신청하기", "토스뱅크 1002-4710-6716", "펀더멘탈", "서울 강남 부근", "https://www.payapp.kr/L/z4jo29"],
   },
   {
     file: "app/globals.css",

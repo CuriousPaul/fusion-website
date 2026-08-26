@@ -999,6 +999,25 @@ textarea:focus-visible,
   color: var(--ink-500);
 }
 
+.details-dialog__payment-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--rosewood-600);
+  color: var(--ivory-050);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.details-dialog__payment-link:hover {
+  background: var(--rosewood-700);
+}
+
 .details-dialog__panel strong {
   color: var(--ink-900);
 }

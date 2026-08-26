@@ -999,6 +999,13 @@ textarea:focus-visible,
   color: var(--ink-500);
 }
 
+.details-dialog__qr {
+  width: min(100%, 18rem);
+  justify-self: center;
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-m);
+}
+
 .details-dialog__payment-link {
   display: inline-flex;
   align-items: center;

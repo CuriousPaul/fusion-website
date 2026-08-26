@@ -477,7 +477,7 @@ export default function Page() {
             </p>
             <div className="cta-cluster">
               <ShareButton label="배우자에게 보내기" />
-              <DetailsCtaButton label="궁금한 점 물어보기" variant="ghost" />
+              <DetailsCtaButton label="궁금한 점 물어보기" variant="ghost" view="contact" />
               <DetailsCtaButton label="신청하기 ›" variant="ghost" />
             </div>
             <p className="section__note">

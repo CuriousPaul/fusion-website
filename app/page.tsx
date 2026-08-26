@@ -38,7 +38,7 @@ const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: "일정·장소·참가비는 어떻게 확인하나요?",
-    a: "현재 확정 중입니다. 확정되는 대로 이 페이지를 통해 안내드리겠습니다. 그때까지는 등록이나 결제를 진행하지 않습니다.",
+    a: "참가비는 부부 두 분 기준 정가 289만원이며, 9월 14일까지 얼리버드 219만원으로 안내드립니다. 구체적인 일정·장소와 신청 방법은 확정되는 대로 이 페이지를 통해 안내드리겠습니다.",
   },
 ];
 
@@ -100,7 +100,7 @@ export default function Page() {
             <ShareButton label="배우자에게 보내기" variant="ghost" />
           </div>
           <p className="hero__note">
-            기혼 부부를 위한 프로그램입니다. 일정·장소·참가비는 확정 후 안내드립니다.
+            기혼 부부를 위한 프로그램입니다. 일정·장소와 신청 방법은 확정 후 안내드립니다.
           </p>
         </div>
       </header>
@@ -404,7 +404,25 @@ export default function Page() {
           </div>
         </section>
 
-        <section className="section section--tint" id="trainers" aria-labelledby="trainers-title">
+        <section className="section section--tint" id="price" aria-labelledby="price-title">
+          <div className="section__inner">
+            <p className="section__eyebrow">참가비</p>
+            <h2 className="section__title" id="price-title">
+              우리 둘을 위한 3일의 투자
+            </h2>
+            <div className="price-card">
+              <p className="price-card__label">부부 두 분 기준</p>
+              <p className="price-card__regular">정가 <s>289만원</s></p>
+              <p className="price-card__early">얼리버드 <strong>219만원</strong></p>
+              <p className="price-card__deadline">9월 14일까지</p>
+            </div>
+            <p className="section__note">
+              구체적인 일정·장소와 신청 방법은 확정되는 대로 안내드립니다.
+            </p>
+          </div>
+        </section>
+
+        <section className="section" id="trainers" aria-labelledby="trainers-title">
           <div className="section__inner">
             <p className="section__eyebrow">함께하는 사람들</p>
             <h2 className="section__title" id="trainers-title">
@@ -471,7 +489,7 @@ export default function Page() {
               <DetailsCtaButton label="참가 신청에 관심 있어요" variant="ghost" />
             </div>
             <p className="section__note">
-              일정·장소·참가비가 확정되면 상담과 신청 방법을 안내드리겠습니다.
+              얼리버드 혜택은 9월 14일까지입니다. 일정·장소와 신청 방법은 확정되는 대로 안내드리겠습니다.
             </p>
           </div>
         </section>
@@ -484,8 +502,8 @@ export default function Page() {
             GAP Community Korea 주최 · Fusion은 GAP Community의 부부 워크숍 프로그램입니다.
           </p>
           <p>
-            이 페이지는 프로그램 안내용으로, 등록이나 결제가 이루어지지 않습니다. 일정·장소·참가비
-            등 세부 사항은 확정 후 안내됩니다.
+            이 페이지는 프로그램 안내용으로, 등록이나 결제가 이루어지지 않습니다. 일정·장소와
+            신청 방법은 확정 후 안내됩니다.
           </p>
         </div>
       </footer>

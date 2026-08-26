@@ -349,6 +349,46 @@ textarea:focus-visible,
   max-width: 26em;
 }
 
+.price-card {
+  display: grid;
+  gap: var(--space-xs);
+  width: min(100%, 34rem);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-l);
+  background: rgba(255, 253, 248, 0.72);
+  box-shadow: var(--shadow-soft);
+}
+
+.price-card__label,
+.price-card__regular,
+.price-card__deadline {
+  color: var(--ink-500);
+}
+
+.price-card__regular s {
+  text-decoration-thickness: 1px;
+}
+
+.price-card__early {
+  color: var(--clay-600);
+  font-size: var(--step-1);
+}
+
+.price-card__early strong {
+  margin-left: 0.25rem;
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  line-height: 1.1;
+  color: var(--rosewood-700);
+}
+
+.price-card__deadline {
+  padding-top: var(--space-s);
+  border-top: 1px solid var(--hairline);
+  font-weight: 600;
+}
+
 .section__lead {
   max-width: 34rem;
   color: var(--ink-700);

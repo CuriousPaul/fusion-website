@@ -445,14 +445,6 @@ export default function Page() {
                   했습니다. 공식 프로필과 사진은 확인 후 안내드립니다.
                 </p>
               </li>
-              <li className="person">
-                <h3>GAP Community Korea</h3>
-                <p className="person__role">주최 · Host: Paul</p>
-                <p className="person__note">
-                  Fusion Korea의 주최를 맡고 있습니다. 프로그램의 권위는 GAP Community와
-                  트레이너에게 있습니다.
-                </p>
-              </li>
             </ul>
             <p className="section__note">
               Fusion은 GAP Community의 부부 워크숍 프로그램입니다. 로고와 공식 자료의 사용은

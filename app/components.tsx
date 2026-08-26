@@ -78,7 +78,7 @@ export function DetailsProvider({ children }: { children: React.ReactNode }) {
           <a className="details-dialog__payment-link" href="https://www.payapp.kr/L/z4jo29" target="_blank" rel="noreferrer">
             카드로 결제하기 <span aria-hidden="true">↗</span>
           </a>
-          <p className="details-dialog__hint">워크샵 장소는 서울 강남 부근이며, 구체적인 일정은 확정되는 대로 안내드립니다.</p>
+          <p className="details-dialog__hint">워크샵은 11월 12일부터 14일까지 서울 강남 부근에서 진행됩니다.</p>
           <div className="details-dialog__actions"><button className="btn btn--primary" type="button" onClick={() => dialogRef.current?.close()}>확인했어요</button></div>
         </div>
       </dialog>

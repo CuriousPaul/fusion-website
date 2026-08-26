@@ -38,7 +38,7 @@ const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: "일정·장소·참가비는 어떻게 확인하나요?",
-    a: "참가비는 부부 두 분 기준 정가 289만원이며, 9월 14일까지 얼리버드 219만원으로 안내드립니다. 장소는 서울 강남 부근이며, 구체적인 일정은 확정되는 대로 이 페이지를 통해 안내드리겠습니다.",
+    a: "참가비는 부부 두 분 기준 정가 289만원이며, 9월 14일까지 얼리버드 219만원으로 안내드립니다. 워크샵은 11월 12일부터 14일까지 서울 강남 부근에서 진행됩니다.",
   },
 ];
 
@@ -100,7 +100,7 @@ export default function Page() {
             <ShareButton label="배우자에게 보내기" variant="ghost" />
           </div>
           <p className="hero__note">
-            기혼 부부를 위한 프로그램입니다. 장소는 서울 강남 부근이며, 구체적인 일정은 확정 후 안내드립니다.
+            기혼 부부를 위한 프로그램입니다. 11월 12일부터 14일까지 서울 강남 부근에서 진행됩니다.
           </p>
         </div>
       </header>
@@ -386,20 +386,20 @@ export default function Page() {
             </h2>
             <dl className="schedule">
               <div className="schedule__row">
-                <dt>1일차</dt>
+                <dt>1일차 · 11월 12일</dt>
                 <dd>09:00 – 19:00</dd>
               </div>
               <div className="schedule__row">
-                <dt>2일차</dt>
+                <dt>2일차 · 11월 13일</dt>
                 <dd>09:00 – 17:30 · 저녁에는 부부만의 시간이 이어집니다</dd>
               </div>
               <div className="schedule__row">
-                <dt>3일차</dt>
+                <dt>3일차 · 11월 14일</dt>
                 <dd>4시간의 마무리 세션</dd>
               </div>
             </dl>
             <p className="section__note">
-              장소는 서울 강남 부근입니다. 구체적인 날짜는 확정되는 대로 이 페이지를 통해 안내드리겠습니다.
+              11월 12일부터 14일까지, 서울 강남 부근에서 진행됩니다.
             </p>
           </div>
         </section>
@@ -417,7 +417,7 @@ export default function Page() {
               <p className="price-card__deadline">9월 14일까지</p>
             </div>
             <p className="section__note">
-              장소는 서울 강남 부근입니다. 구체적인 일정은 확정되는 대로 안내드립니다.
+              워크샵은 11월 12일부터 14일까지 서울 강남 부근에서 진행됩니다.
             </p>
           </div>
         </section>
@@ -481,7 +481,7 @@ export default function Page() {
               <DetailsCtaButton label="신청하기 ›" variant="ghost" />
             </div>
             <p className="section__note">
-              얼리버드 혜택은 9월 14일까지입니다. 장소는 서울 강남 부근이며, 구체적인 일정은 확정되는 대로 안내드리겠습니다.
+              얼리버드 혜택은 9월 14일까지입니다. 워크샵은 11월 12일부터 14일까지 서울 강남 부근에서 진행됩니다.
             </p>
           </div>
         </section>
@@ -494,7 +494,7 @@ export default function Page() {
             GAP Community Korea 주최 · Fusion은 GAP Community의 부부 워크숍 프로그램입니다.
           </p>
           <p>
-            장소는 서울 강남 부근입니다. 구체적인 일정은 확정 후 안내됩니다.
+            워크샵은 11월 12일부터 14일까지 서울 강남 부근에서 진행됩니다.
           </p>
         </div>
       </footer>

@@ -35,7 +35,7 @@ const sourceChecks = [
   {
     file: "app/page.tsx",
     label: "FAQ scope",
-    phrases: ["기혼 부부", "통역", "치료", "확정되는 대로", "한 명만 참가"],
+    phrases: ["기혼 부부", "통역", "치료", "11월 12일부터 14일까지", "한 명만 참가"],
   },
   {
     file: "app/page.tsx",

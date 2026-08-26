@@ -980,6 +980,25 @@ textarea:focus-visible,
   color: var(--ink-700);
 }
 
+.details-dialog__account {
+  display: grid;
+  gap: var(--space-2xs);
+  padding: var(--space-m);
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-m);
+  background: rgba(255, 253, 248, 0.72);
+}
+
+.details-dialog__account strong {
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  color: var(--rosewood-700);
+}
+
+.details-dialog__account span {
+  color: var(--ink-500);
+}
+
 .details-dialog__panel strong {
   color: var(--ink-900);
 }

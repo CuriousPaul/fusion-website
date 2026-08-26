@@ -18,7 +18,7 @@ const sourceChecks = [
       "우리 둘을 위한 3일 알아보기",
       "배우자에게 보내기",
       "결혼에 문제가 생길 때까지",
-      "참가 신청",
+      "신청하기",
       "Fusion Korea",
     ],
   },
@@ -54,8 +54,8 @@ const sourceChecks = [
   },
   {
     file: "app/components.tsx",
-    label: "transparent details dialog",
-    phrases: ["등록이나 결제를 받지 않고", "개인정보도 입력받지 않습니다", "확정되는 대로"],
+    label: "application details dialog",
+    phrases: ["신청하기", "토스뱅크 1002-4710-6716", "펀더멘탈", "서울 강남 부근"],
   },
   {
     file: "app/globals.css",

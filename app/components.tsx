@@ -72,9 +72,10 @@ export function DetailsProvider({ children }: { children: React.ReactNode }) {
       {children}
       <dialog className="details-dialog" ref={dialogRef} aria-labelledby="details-title">
         <div className="details-dialog__panel">
-          <h2 className="details-dialog__title" id="details-title">신청 안내를 준비하고 있어요.</h2>
-          <p>현재 이 페이지에서는 <strong>등록이나 결제를 받지 않고</strong>, 개인정보도 입력받지 않습니다.</p>
-          <p className="details-dialog__hint">일정·장소와 신청 방법은 확정되는 대로 안내드리겠습니다.</p>
+          <h2 className="details-dialog__title" id="details-title">신청하기</h2>
+          <p>참가비는 아래 계좌로 입금해 주세요.</p>
+          <p className="details-dialog__account"><strong>토스뱅크 1002-4710-6716</strong><span>펀더멘탈</span></p>
+          <p className="details-dialog__hint">워크샵 장소는 서울 강남 부근이며, 구체적인 일정은 확정되는 대로 안내드립니다.</p>
           <div className="details-dialog__actions"><button className="btn btn--primary" type="button" onClick={() => dialogRef.current?.close()}>확인했어요</button></div>
         </div>
       </dialog>

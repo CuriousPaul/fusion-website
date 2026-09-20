@@ -38,7 +38,7 @@ const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: "일정·장소·참가비는 어떻게 확인하나요?",
-    a: "참가비는 부부 두 분 기준 정가 289만원이며, 9월 14일까지 얼리버드 219만원으로 안내드립니다. 워크샵은 11월 12일부터 14일까지 서울 강남 부근에서 진행됩니다.",
+    a: "참가비는 부부 두 분 기준 정가 289만원이며, 9월 30일까지 얼리버드 219만원으로 안내드립니다. 워크샵은 11월 12일부터 14일까지 서울 강남 부근에서 진행됩니다.",
   },
 ];
 
@@ -414,7 +414,7 @@ export default function Page() {
               <p className="price-card__label">부부 두 분 기준</p>
               <p className="price-card__regular">정가 <s>289만원</s></p>
               <p className="price-card__early">얼리버드 <strong>219만원</strong></p>
-              <p className="price-card__deadline">9월 14일까지</p>
+              <p className="price-card__deadline">9월 30일까지</p>
             </div>
             <p className="section__note">
               워크샵은 11월 12일부터 14일까지 서울 강남 부근에서 진행됩니다.
@@ -481,7 +481,7 @@ export default function Page() {
               <DetailsCtaButton label="신청하기 ›" variant="ghost" />
             </div>
             <p className="section__note">
-              얼리버드 혜택은 9월 14일까지입니다. 워크샵은 11월 12일부터 14일까지 서울 강남 부근에서 진행됩니다.
+              얼리버드 혜택은 9월 30일까지입니다. 워크샵은 11월 12일부터 14일까지 서울 강남 부근에서 진행됩니다.
             </p>
           </div>
         </section>
